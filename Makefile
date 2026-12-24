@@ -24,9 +24,9 @@ all:
 	@echo "make clean.obj - remove all obj files"
 	@echo "make clean - remove all obj files and executable files"
 
-mos_ppc: sub_projects_mos_ppc build_out
+mos_ppc: sub_projects_mos_ppc build_dist
 
-cross_mos_ppc: sub_projects_cross_mos_ppc build_out
+cross_mos_ppc: sub_projects_cross_mos_ppc build_dist
 
 sub_projects_build:
 	@echo "------------------------------------------------"
@@ -43,7 +43,7 @@ sub_projects_mos_ppc: sub_projects_build
 sub_projects_cross_mos_ppc: BUILD_TARGET=cross_morphos_ppc
 sub_projects_cross_mos_ppc: sub_projects_build
 
-build_out:
+build_dist:
 	mkdir -p $(DIST_APP_PATH)
 	@for dir in $(SUB_PROJECTS); do \
 		echo "copy ... " $$dir/out/morphos/ppc/"*" $(DIST_APP_PATH); \
@@ -75,8 +75,8 @@ clean: clean.obj
 		$(MAKE) clean -C $$dir; \
 	done
 
-rebuild_mos_ppc: clean mos_ppc build_out
-rebuild_cross_mos_ppc: clean cross_mos_ppc build_out
+rebuild_mos_ppc: clean mos_ppc build_dist
+rebuild_cross_mos_ppc: clean cross_mos_ppc build_dist
 
 AOSCPP_PATH ?= ../AmigaOS.cpp.wrapper
 MUICPP_PATH ?= ../AmigaOS.MUI.cpp.wrapper
@@ -98,4 +98,4 @@ check:
 		-D_NO_PPCINLINE -D_GLIBCXX_USE_WCHAR_T=0 -D__MORPHOS__ \
 		app/src
 
-.NOTPARALLEL: build_out
+.NOTPARALLEL: build_dist
