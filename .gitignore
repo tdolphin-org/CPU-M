@@ -34,6 +34,7 @@
 # custom folders
 obj/*
 out/*
+dist/*
 app/out/*
 Version.hpp
 Version.cpp

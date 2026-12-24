@@ -11,8 +11,8 @@
 SUB_PROJECTS = app
 APP_DRAWER_NAME = CPU-M
 
-OUT_PATH = out
-OUT_APP_PATH = $(OUT_PATH)/$(APP_DRAWER_NAME)
+DIST_PATH = dist
+DIST_APP_PATH = $(DIST_PATH)/$(APP_DRAWER_NAME)
 
 include app/appversion.txt
 
@@ -44,25 +44,25 @@ sub_projects_cross_mos_ppc: BUILD_TARGET=cross_morphos_ppc
 sub_projects_cross_mos_ppc: sub_projects_build
 
 build_out:
-	mkdir -p $(OUT_APP_PATH)
+	mkdir -p $(DIST_APP_PATH)
 	@for dir in $(SUB_PROJECTS); do \
-		echo "copy ... " $$dir/out/morphos/ppc/"*" $(OUT_APP_PATH); \
-		cp -R $$dir/out/morphos/ppc/* $(OUT_APP_PATH); \
+		echo "copy ... " $$dir/out/morphos/ppc/"*" $(DIST_APP_PATH); \
+		cp -R $$dir/out/morphos/ppc/* $(DIST_APP_PATH); \
 	done
-	mkdir -p $(OUT_APP_PATH)/images
-	cp -r data/images/* $(OUT_APP_PATH)/images
-	mkdir -p $(OUT_APP_PATH)/specs
-	cp -r data/specs/*.csv $(OUT_APP_PATH)/specs
-	cp docs/header.readme $(OUT_APP_PATH)/CPU-M.readme
-	sed -i "s/%VERSION%/$(APP_VERSION)/g" $(OUT_APP_PATH)/CPU-M.readme
-	fold -w78 -s docs/CPU-M.readme >> $(OUT_APP_PATH)/CPU-M.readme
-	cp data/icons/CPU-M.drawer.info $(OUT_PATH)/CPU-M.info
-	cp data/icons/CPU-M.info $(OUT_APP_PATH)
-	cp data/icons/CPU-M.readme.info $(OUT_APP_PATH)
-	cp LICENSE $(OUT_APP_PATH)
-	cp data/icons/LICENSE.info $(OUT_APP_PATH)
-	rm -f $(OUT_APP_PATH)/$(APP_DRAWER_NAME)_*
-	cd $(OUT_PATH); lha a $(APP_DRAWER_NAME).lha $(APP_DRAWER_NAME) $(APP_DRAWER_NAME).info
+	mkdir -p $(DIST_APP_PATH)/images
+	cp -r data/images/* $(DIST_APP_PATH)/images
+	mkdir -p $(DIST_APP_PATH)/specs
+	cp -r data/specs/*.csv $(DIST_APP_PATH)/specs
+	cp docs/header.readme $(DIST_APP_PATH)/CPU-M.readme
+	sed -i "s/%VERSION%/$(APP_VERSION)/g" $(DIST_APP_PATH)/CPU-M.readme
+	fold -w78 -s docs/CPU-M.readme >> $(DIST_APP_PATH)/CPU-M.readme
+	cp data/icons/CPU-M.drawer.info $(DIST_PATH)/CPU-M.info
+	cp data/icons/CPU-M.info $(DIST_APP_PATH)
+	cp data/icons/CPU-M.readme.info $(DIST_APP_PATH)
+	cp LICENSE $(DIST_APP_PATH)
+	cp data/icons/LICENSE.info $(DIST_APP_PATH)
+	rm -f $(DIST_APP_PATH)/$(APP_DRAWER_NAME)_*
+	cd $(DIST_PATH); lha a $(APP_DRAWER_NAME).lha $(APP_DRAWER_NAME) $(APP_DRAWER_NAME).info
 
 clean.obj:
 	@for dir in $(SUB_PROJECTS); do \
@@ -70,7 +70,7 @@ clean.obj:
 	done
 
 clean: clean.obj
-	rm -f -R $(OUT_PATH)/*
+	rm -f -R $(DIST_PATH)/*
 	@for dir in $(SUB_PROJECTS); do \
 		$(MAKE) clean -C $$dir; \
 	done
