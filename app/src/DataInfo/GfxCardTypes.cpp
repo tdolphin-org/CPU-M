@@ -205,6 +205,36 @@ namespace DataInfo
 
             // AMD Radeon RX 6000 series
             { "amd_radeon_rx_6400", GfxCardID::AMD_Radeon_RX_6400 },
+
+            // Nvidia RIVA series
+            { "nvidia_riva_128", GfxCardID::Nvidia_RIVA_128 },
+            { "nvidia_riva_128zx", GfxCardID::Nvidia_RIVA_128ZX },
+            { "nvidia_riva_tnt", GfxCardID::Nvidia_RIVA_TNT },
+            { "nvidia_riva_vanta_lt", GfxCardID::Nvidia_RIVA_Vanta_LT },
+            { "nvidia_riva_vanta", GfxCardID::Nvidia_RIVA_Vanta },
+            { "nvidia_riva_tnt2_m64", GfxCardID::Nvidia_RIVA_TNT2_M64 },
+            { "nvidia_riva_tnt2", GfxCardID::Nvidia_RIVA_TNT2 },
+            { "nvidia_riva_tnt2_pro", GfxCardID::Nvidia_RIVA_TNT2_Pro },
+            { "nvidia_riva_tnt2_ultra", GfxCardID::Nvidia_RIVA_TNT2_Ultra },
+
+            // Nvidia GeForce 256 series
+            { "nvidia_geforce_256_sdr", GfxCardID::Nvidia_GeForce_256_SDR },
+            { "nvidia_geforce_256_ddr", GfxCardID::Nvidia_GeForce_256_DDR },
+
+            // Nvidia GeForce 2 series
+            { "nvidia_geforce2_mx_200", GfxCardID::Nvidia_GeForce2_MX_200 },
+            { "nvidia_geforce2_mx", GfxCardID::Nvidia_GeForce2_MX },
+            { "nvidia_geforce2_mx_400", GfxCardID::Nvidia_GeForce2_MX_400 },
+            { "nvidia_geforce2_gts", GfxCardID::Nvidia_GeForce2_GTS },
+            { "nvidia_geforce2_pro", GfxCardID::Nvidia_GeForce2_Pro },
+            { "nvidia_geforce2_ti", GfxCardID::Nvidia_GeForce2_Ti },
+            { "nvidia_geforce2_ti_vx", GfxCardID::Nvidia_GeForce2_Ti_VX },
+            { "nvidia_geforce2_ultra", GfxCardID::Nvidia_GeForce2_Ultra },
+
+            // Nvidia GeForce 3 series
+            { "nvidia_geforce3_ti200", GfxCardID::Nvidia_GeForce3_Ti200 },
+            { "nvidia_geforce3", GfxCardID::Nvidia_GeForce3 },
+            { "nvidia_geforce3_ti500", GfxCardID::Nvidia_GeForce3_Ti500 },
         };
 
         std::string lowerStr = str;

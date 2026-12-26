@@ -202,7 +202,37 @@ namespace DataInfo
         AMD_Radeon_RX_560X,
 
         // AMD Radeon RX 6000 series
-        AMD_Radeon_RX_6400
+        AMD_Radeon_RX_6400,
+
+        // Nvidia RIVA series
+        Nvidia_RIVA_128,
+        Nvidia_RIVA_128ZX,
+        Nvidia_RIVA_TNT,
+        Nvidia_RIVA_Vanta_LT,
+        Nvidia_RIVA_Vanta,
+        Nvidia_RIVA_TNT2_M64,
+        Nvidia_RIVA_TNT2,
+        Nvidia_RIVA_TNT2_Pro,
+        Nvidia_RIVA_TNT2_Ultra,
+
+        // Nvidia GeForce 256 series
+        Nvidia_GeForce_256_SDR,
+        Nvidia_GeForce_256_DDR,
+
+        // Nvidia GeForce 2 series
+        Nvidia_GeForce2_MX_200,
+        Nvidia_GeForce2_MX,
+        Nvidia_GeForce2_MX_400,
+        Nvidia_GeForce2_GTS,
+        Nvidia_GeForce2_Pro,
+        Nvidia_GeForce2_Ti,
+        Nvidia_GeForce2_Ti_VX,
+        Nvidia_GeForce2_Ultra,
+
+        // Nvidia GeForce 3 series
+        Nvidia_GeForce3_Ti200,
+        Nvidia_GeForce3,
+        Nvidia_GeForce3_Ti500,
     };
 
     std::optional<GfxCardID> StringToGfxCardID(const std::string &str);
