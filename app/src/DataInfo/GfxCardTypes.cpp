@@ -48,6 +48,7 @@ namespace DataInfo
 
             // ATI/AMD Radeon R100 series (7xxx)
             { "ati_radeon_7000", GfxCardID::ATI_Radeon_7000 },
+            { "ati_radeon_7100", GfxCardID::ATI_Radeon_7100 },
             { "ati_radeon_7200", GfxCardID::ATI_Radeon_7200 },
             { "ati_radeon_7500", GfxCardID::ATI_Radeon_7500 },
             { "ati_radeon_7500_le", GfxCardID::ATI_Radeon_7500_LE },
@@ -79,6 +80,16 @@ namespace DataInfo
             { "ati_radeon_9800_xt", GfxCardID::ATI_Radeon_9800_XT },
 
             // ATI/AMD Radeon R300-R500 series (X series)
+            { "ati_radeon_x300", GfxCardID::ATI_Radeon_X300 },
+            { "ati_radeon_x300_le", GfxCardID::ATI_Radeon_X300_LE },
+            { "ati_radeon_x300_se", GfxCardID::ATI_Radeon_X300_SE },
+            { "ati_radeon_x300_se_hypermemory", GfxCardID::ATI_Radeon_X300_SE_HyperMemory },
+            { "ati_radeon_x550", GfxCardID::ATI_Radeon_X550 },
+            { "ati_radeon_x550_hypermemory", GfxCardID::ATI_Radeon_X550_HyperMemory },
+            { "ati_radeon_x600_se", GfxCardID::ATI_Radeon_X600_SE },
+            { "ati_radeon_x600", GfxCardID::ATI_Radeon_X600 },
+            { "ati_radeon_x600_pro_rv370", GfxCardID::ATI_Radeon_X600_Pro_RV370 },
+            { "ati_radeon_x600_pro_rv380", GfxCardID::ATI_Radeon_X600_Pro_RV380 },
             { "ati_radeon_x600_xt", GfxCardID::ATI_Radeon_X600_XT },
             { "ati_radeon_x800_xt_agp", GfxCardID::ATI_Radeon_X800_XT_AGP },
             { "ati_radeon_x800_xt", GfxCardID::ATI_Radeon_X800_XT },

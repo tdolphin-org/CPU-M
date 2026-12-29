@@ -13,7 +13,9 @@ namespace DataInfo
 {
     /// @brief Graphics Cards Identifiers supported by CPU-M and MorphOS ... and much more
     /// source: https://www.morphos-team.net/hardware
-    /// other references: https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units
+    /// other references:
+    ///     https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units
+    ///     https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units
     enum class GfxCardID
     {
         // 3dfx Voodoo series (limited support)
@@ -48,6 +50,7 @@ namespace DataInfo
 
         // ATI/AMD Radeon R100/RV200 series (7xxx)
         ATI_Radeon_7000, // rebranded Radeon VE
+        ATI_Radeon_7100, // rebranded Radeon LE
         ATI_Radeon_7200,
         ATI_Radeon_7500,
         ATI_Radeon_7500_LE,
@@ -79,6 +82,16 @@ namespace DataInfo
         ATI_Radeon_9800_XT,
 
         // ATI/AMD Radeon R300-R500 series (X series)
+        ATI_Radeon_X300,
+        ATI_Radeon_X300_LE,
+        ATI_Radeon_X300_SE,
+        ATI_Radeon_X300_SE_HyperMemory,
+        ATI_Radeon_X550,
+        ATI_Radeon_X550_HyperMemory,
+        ATI_Radeon_X600_SE,
+        ATI_Radeon_X600,
+        ATI_Radeon_X600_Pro_RV370,
+        ATI_Radeon_X600_Pro_RV380,
         ATI_Radeon_X600_XT,
         ATI_Radeon_X800_XT_AGP,
         ATI_Radeon_X800_XT,
@@ -286,7 +299,6 @@ namespace DataInfo
         Nvidia_GeForce_6200_SE_TurboCache,
         Nvidia_GeForce_6200_LE,
         Nvidia_GeForce_6200_LE_512,
-        Nvidia_GeForce_6200_LE,
         Nvidia_GeForce_6200_PCI,
         Nvidia_GeForce_6200_TurboCache,
         Nvidia_GeForce_6200_AGP,
