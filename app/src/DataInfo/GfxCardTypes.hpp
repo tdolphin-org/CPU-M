@@ -229,10 +229,56 @@ namespace DataInfo
         Nvidia_GeForce2_Ti_VX,
         Nvidia_GeForce2_Ultra,
 
+        // ...
         // Nvidia GeForce 3 series
         Nvidia_GeForce3_Ti200,
         Nvidia_GeForce3,
         Nvidia_GeForce3_Ti500,
+
+        // Nvidia GeForce 4 series
+        Nvidia_GeForce4_MX_420,
+        Nvidia_GeForce4_MX_440_SE,
+        Nvidia_GeForce4_MX_440,
+        Nvidia_GeForce4_MX_440_Mac_Edition,
+        Nvidia_GeForce4_MX_440_8x,
+        Nvidia_GeForce4_MX_460,
+        Nvidia_GeForce4_MX_4000,
+        Nvidia_GeForce4_MX_4000_Rev_2,
+        Nvidia_GeForce4_Ti_4200,
+        Nvidia_GeForce4_Ti_4200_8x,
+        Nvidia_GeForce_PCX_4300,
+        Nvidia_GeForce4_Ti_4400,
+        Nvidia_GeForce4_Ti_4600,
+        Nvidia_GeForce4_Ti_4800_SE,
+        Nvidia_GeForce4_Ti_4800,
+
+        // Nvidia GeForce 5 series
+        Nvidia_GeForce_FX_5100,
+        Nvidia_GeForce_FX_5200_LE,
+        Nvidia_GeForce_FX_5200,
+        Nvidia_GeForce_FX_5200_Rev_2,
+        Nvidia_GeForce_FX_5200_Ultra_Mac_Edition,
+        Nvidia_GeForce_FX_5200_Ultra,
+        Nvidia_GeForce_PCX_5300,
+        Nvidia_GeForce_FX_5500,
+        Nvidia_GeForce_FX_5600_XT,
+        Nvidia_GeForce_FX_5600,
+        Nvidia_GeForce_FX_5600_Ultra,
+        Nvidia_GeForce_FX_5700_VE,
+        Nvidia_GeForce_FX_5700_LE,
+        Nvidia_GeForce_FX_5700_EP,
+        Nvidia_GeForce_FX_5700_E_S,
+        Nvidia_GeForce_FX_5700,
+        Nvidia_GeForce_FX_5700_Ultra,
+        Nvidia_GeForce_PCX_5750,
+        Nvidia_GeForce_FX_5800,
+        Nvidia_GeForce_FX_5800_Ultra,
+        Nvidia_GeForce_FX_5900_ZT,
+        Nvidia_GeForce_FX_5900_XT,
+        Nvidia_GeForce_FX_5900,
+        Nvidia_GeForce_PCX_5900,
+        Nvidia_GeForce_FX_5900_Ultra,
+        Nvidia_GeForce_FX_5950_Ultra,
     };
 
     std::optional<GfxCardID> StringToGfxCardID(const std::string &str);
