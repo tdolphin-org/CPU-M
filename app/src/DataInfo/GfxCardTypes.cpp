@@ -253,7 +253,7 @@ namespace DataInfo
             { "nvidia_geforce4_ti_4800_se", GfxCardID::Nvidia_GeForce4_Ti_4800_SE },
             { "nvidia_geforce4_ti_4800", GfxCardID::Nvidia_GeForce4_Ti_4800 },
 
-            // Nvidia GeForce 5 series
+            // Nvidia GeForce 5000 series
             { "nvidia_geforce_fx_5100", GfxCardID::Nvidia_GeForce_FX_5100 },
             { "nvidia_geforce_fx_5200_le", GfxCardID::Nvidia_GeForce_FX_5200_LE },
             { "nvidia_geforce_fx_5200", GfxCardID::Nvidia_GeForce_FX_5200 },
@@ -280,6 +280,40 @@ namespace DataInfo
             { "nvidia_geforce_pcx_5900", GfxCardID::Nvidia_GeForce_PCX_5900 },
             { "nvidia_geforce_fx_5900_ultra", GfxCardID::Nvidia_GeForce_FX_5900_Ultra },
             { "nvidia_geforce_fx_5950_ultra", GfxCardID::Nvidia_GeForce_FX_5950_Ultra },
+
+            // Nvidia GeForce 6000 series
+            { "nvidia_geforce_6100", GfxCardID::Nvidia_GeForce_6100 },
+            { "nvidia_geforce_6200_se_turbocache", GfxCardID::Nvidia_GeForce_6200_SE_TurboCache },
+            { "nvidia_geforce_6200_le", GfxCardID::Nvidia_GeForce_6200_LE },
+            { "nvidia_geforce_6200_le_512", GfxCardID::Nvidia_GeForce_6200_LE_512 },
+            { "nvidia_geforce_6200_le", GfxCardID::Nvidia_GeForce_6200_LE },
+            { "nvidia_geforce_6200_pci", GfxCardID::Nvidia_GeForce_6200_PCI },
+            { "nvidia_geforce_6200_turbocache", GfxCardID::Nvidia_GeForce_6200_TurboCache },
+            { "nvidia_geforce_6200_agp", GfxCardID::Nvidia_GeForce_6200_AGP },
+            { "nvidia_geforce_6200", GfxCardID::Nvidia_GeForce_6200 },
+            { "nvidia_geforce_6200_x2", GfxCardID::Nvidia_GeForce_6200_X2 },
+            { "nvidia_geforce_6500", GfxCardID::Nvidia_GeForce_6500 },
+            { "nvidia_geforce_6600_ve", GfxCardID::Nvidia_GeForce_6600_VE },
+            { "nvidia_geforce_6600_le", GfxCardID::Nvidia_GeForce_6600_LE },
+            { "nvidia_geforce_6600", GfxCardID::Nvidia_GeForce_6600 },
+            { "nvidia_geforce_6600_gt", GfxCardID::Nvidia_GeForce_6600_GT },
+            { "nvidia_geforce_6600_gt_dual", GfxCardID::Nvidia_GeForce_6600_GT_Dual },
+            { "nvidia_geforce_6610_xl", GfxCardID::Nvidia_GeForce_6610_XL },
+            { "nvidia_geforce_6700_xl", GfxCardID::Nvidia_GeForce_6700_XL },
+            { "nvidia_geforce_6800_xe", GfxCardID::Nvidia_GeForce_6800_XE },
+            { "nvidia_geforce_6800_le_agp", GfxCardID::Nvidia_GeForce_6800_LE_AGP },
+            { "nvidia_geforce_6800_xt", GfxCardID::Nvidia_GeForce_6800_XT },
+            { "nvidia_geforce_6800", GfxCardID::Nvidia_GeForce_6800 },
+            { "nvidia_geforce_6800_gto", GfxCardID::Nvidia_GeForce_6800_GTO },
+            { "nvidia_geforce_6800_gs", GfxCardID::Nvidia_GeForce_6800_GS },
+            { "nvidia_geforce_6800_gt_agp", GfxCardID::Nvidia_GeForce_6800_GT_AGP },
+            { "nvidia_geforce_6800_gt_ddl", GfxCardID::Nvidia_GeForce_6800_GT_DDL },
+            { "nvidia_geforce_6800_gt", GfxCardID::Nvidia_GeForce_6800_GT },
+            { "nvidia_geforce_6800_gt_dual", GfxCardID::Nvidia_GeForce_6800_GT_Dual },
+            { "nvidia_geforce_6800_ultra_agp", GfxCardID::Nvidia_GeForce_6800_Ultra_AGP },
+            { "nvidia_geforce_6800_ultra_ddl", GfxCardID::Nvidia_GeForce_6800_Ultra_DDL },
+            { "nvidia_geforce_6800_ultra", GfxCardID::Nvidia_GeForce_6800_Ultra },
+
         };
 
         std::string lowerStr = str;

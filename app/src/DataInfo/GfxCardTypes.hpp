@@ -11,8 +11,9 @@
 
 namespace DataInfo
 {
-    /// @brief Graphics Cards Identifiers supported by CPU-M and MorphOS
+    /// @brief Graphics Cards Identifiers supported by CPU-M and MorphOS ... and much more
     /// source: https://www.morphos-team.net/hardware
+    /// other references: https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units
     enum class GfxCardID
     {
         // 3dfx Voodoo series (limited support)
@@ -252,7 +253,7 @@ namespace DataInfo
         Nvidia_GeForce4_Ti_4800_SE,
         Nvidia_GeForce4_Ti_4800,
 
-        // Nvidia GeForce 5 series
+        // Nvidia GeForce 5000 series
         Nvidia_GeForce_FX_5100,
         Nvidia_GeForce_FX_5200_LE,
         Nvidia_GeForce_FX_5200,
@@ -279,6 +280,39 @@ namespace DataInfo
         Nvidia_GeForce_PCX_5900,
         Nvidia_GeForce_FX_5900_Ultra,
         Nvidia_GeForce_FX_5950_Ultra,
+
+        // Nvidia GeForce 6000 series
+        Nvidia_GeForce_6100,
+        Nvidia_GeForce_6200_SE_TurboCache,
+        Nvidia_GeForce_6200_LE,
+        Nvidia_GeForce_6200_LE_512,
+        Nvidia_GeForce_6200_LE,
+        Nvidia_GeForce_6200_PCI,
+        Nvidia_GeForce_6200_TurboCache,
+        Nvidia_GeForce_6200_AGP,
+        Nvidia_GeForce_6200,
+        Nvidia_GeForce_6200_X2,
+        Nvidia_GeForce_6500,
+        Nvidia_GeForce_6600_VE,
+        Nvidia_GeForce_6600_LE,
+        Nvidia_GeForce_6600,
+        Nvidia_GeForce_6600_GT,
+        Nvidia_GeForce_6600_GT_Dual,
+        Nvidia_GeForce_6610_XL,
+        Nvidia_GeForce_6700_XL,
+        Nvidia_GeForce_6800_XE,
+        Nvidia_GeForce_6800_LE_AGP,
+        Nvidia_GeForce_6800_XT,
+        Nvidia_GeForce_6800,
+        Nvidia_GeForce_6800_GTO,
+        Nvidia_GeForce_6800_GS,
+        Nvidia_GeForce_6800_GT_AGP,
+        Nvidia_GeForce_6800_GT_DDL,
+        Nvidia_GeForce_6800_GT,
+        Nvidia_GeForce_6800_GT_Dual,
+        Nvidia_GeForce_6800_Ultra_AGP,
+        Nvidia_GeForce_6800_Ultra_DDL,
+        Nvidia_GeForce_6800_Ultra,
     };
 
     std::optional<GfxCardID> StringToGfxCardID(const std::string &str);
