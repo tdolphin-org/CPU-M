@@ -98,7 +98,9 @@ namespace DataInfo
         ATI_RV535, // RV535
         ATI_RV570, // RV570
         ATI_R580_PLUS, // R580+
+        ATI_RV610, // RV610
         ATI_RV620, // RV620
+        ATI_RV630, // RV630
         ATI_RV670, // RV670
         ATI_RV710, // RV710
         ATI_RV730, // RV730
@@ -134,6 +136,8 @@ namespace DataInfo
         ATI_RV535_XT, // RV535 XT (variant of RV535) used by Radeon X1650 Pro
         ATI_RV570_XL, // RV570 XL (variant of RV570)
         ATI_R580_PLUS_XT, // R580+ XT (variant of R580+)
+        ATI_RV610_LE, // RV610 LE (variant of RV610)
+        ATI_RV610_PRO, // RV610 Pro (variant of RV610)
         ATI_RV620_LE, // RV620 LE (variant of RV620)
         ATI_RV670_Pro, // RV670 Pro (variant of RV670)
         ATI_RV730_XT, // RV730 XT (variant of RV730)
