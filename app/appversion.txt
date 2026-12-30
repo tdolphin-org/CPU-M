@@ -1,1 +1,1 @@
-export APP_VERSION = 0.9.2
+export APP_VERSION = 0.9.3
