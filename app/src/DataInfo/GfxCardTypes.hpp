@@ -126,7 +126,6 @@ namespace DataInfo
         AMD_Radeon_HD_2400,
         AMD_Radeon_HD_2400_Pro,
         AMD_Radeon_HD_2400_XT,
-        AMD_Radeon_HD_2600,
         AMD_Radeon_HD_2600_Pro,
         AMD_Radeon_HD_2600_XT,
         AMD_Radeon_HD_2900_GT,

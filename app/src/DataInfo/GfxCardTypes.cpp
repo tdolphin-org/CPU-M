@@ -124,7 +124,6 @@ namespace DataInfo
             { "amd_radeon_hd_2400", GfxCardID::AMD_Radeon_HD_2400 },
             { "amd_radeon_hd_2400_pro", GfxCardID::AMD_Radeon_HD_2400_Pro },
             { "amd_radeon_hd_2400_xt", GfxCardID::AMD_Radeon_HD_2400_XT },
-            { "amd_radeon_hd_2600", GfxCardID::AMD_Radeon_HD_2600 },
             { "amd_radeon_hd_2600_pro", GfxCardID::AMD_Radeon_HD_2600_Pro },
             { "amd_radeon_hd_2600_xt", GfxCardID::AMD_Radeon_HD_2600_XT },
             { "amd_radeon_hd_2900_gt", GfxCardID::AMD_Radeon_HD_2900_GT },
