@@ -80,30 +80,51 @@ namespace DataInfo
         // ATI/AMD series
         ATI_Rage_128, // Rage 128
         ATI_Rage_128_Pro, // Rage 128 Pro
-        ATI_R200, // R200
+        ATI_RV100, // RV100
         ATI_RV200, // RV200
         ATI_RV250, // RV250
         ATI_RV280, // RV280
-        ATI_R300, // R300
         ATI_RV350, // RV350
-        ATI_R350, // R350
+        ATI_RV351, // RV351
         ATI_RV360, // RV360
+        ATI_RV370, // RV370
         ATI_RV380, // RV380
         ATI_RV410, // RV410
-        ATI_R420, // R420
-        ATI_R423, // R423
         ATI_RV505, // RV505
         ATI_RV515, // RV515
         ATI_RV516, // RV516
+        ATI_RV530, // RV530
         ATI_RV535, // RV535
+        ATI_RV560, // RV560
         ATI_RV570, // RV570
-        ATI_R580_PLUS, // R580+
         ATI_RV610, // RV610
         ATI_RV620, // RV620
         ATI_RV630, // RV630
+        ATI_RV635, // RV635
         ATI_RV670, // RV670
         ATI_RV710, // RV710
+        ATI_RV711, // RV711
         ATI_RV730, // RV730
+        ATI_RV740, // RV740
+        ATI_RV770, // RV770
+        ATI_RV790, // RV790
+        ATI_R100, // R100
+        ATI_R200, // R200
+        ATI_R250, // R250
+        ATI_R300, // R300
+        ATI_R350, // R350
+        ATI_R360, // R360
+        ATI_R420, // R420
+        ATI_R423, // R423
+        ATI_R430, // R430
+        ATI_R480, // R480
+        ATI_R481, // R481
+        ATI_R520, // R520
+        ATI_R580, // R580
+        ATI_R580_PLUS, // R580+
+        ATI_R600, // R600
+        ATI_R680, // R680
+        ATI_R700, // R700
         AMD_BARTS, // Barts
         AMD_CAICOS, // Caicos
         AMD_CEDAR, // Cedar
